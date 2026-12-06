@@ -10,12 +10,4 @@ I work across three layers of go-to-market:
 
 3. **RevOps:** CRM administration, integration, and reporting (HubSpot, Salesforce, Attio).
 
-## How I work
-
-1. **Meet with each revenue team.** Understand how they work and identify friction and forces.
-2. **Map the process.** Find the best strategy to remove or reduce friction for the teams and clients.
-3. **Build the system.** Connect the tools, data, workflows, and AI agents end to end.
-4. **Ship it live.** Deploy it so the team uses it, then measure the results.
-5. **Plan for what breaks.** Check limits, costs, and failure points up front, so the system holds up on the hard days.
-
 See my pinned repos for systems I've built and what they delivered.
