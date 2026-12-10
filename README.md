@@ -1,13 +1,98 @@
-# Aisha · GTM System Engineer
+<img src="github-banner-dark-coral.gif" width="100%" alt="Building systems that power every step of your revenue plan.">
 
-I'll take on the responsibility of building every GTM system your revenue engine needs, from the moment a potential buyer is identified to when they become customers or subscribers, and beyond.
+## My skills
 
-I work across three layers of go-to-market:
+<details>
+<summary><b>GTM engineering</b></summary>
 
-1. **GTM systems (AI agents, workflows, Python, SQL, n8n, Clay, CRMs and others):** the systems that run the full customer journey across sales, marketing, product and customer support.
+**Signal-Based Lead Generation**<br>
+I build signal-triggered outbound systems that act on buying intent such as hiring, funding, tech changes, product usage and engagement. Signals are captured, enriched and scored, then sent to reps with context and messaging, so they reach the right accounts at the right time.
 
-2. **Outbound systems:** end-to-end outbound: buying signals, list building and enrichment, ICP segmentation, copywriting, and sending infrastructure with healthy deliverability.
+**Lead Qualification and Routing**<br>
+I design routing systems that get every inbound, product-qualified and outbound lead to the right owner quickly. I build scoring and qualification logic, territory and account ownership rules, and assignment based on rotation or capacity, so no lead sits unworked and the handoff from marketing to sales stays clean.
 
-3. **RevOps:** CRM administration, integration, and reporting (HubSpot, Salesforce, Attio).
+**API and Integrations**<br>
+I connect the GTM stack so data moves correctly between the CRM, the data warehouse, product databases and sales tools. I build and maintain integrations across platforms such as Salesforce, HubSpot, Clay and call recording tools, and monitor them so issues are caught before they reach reporting.
 
-See my pinned repos for systems I've built and what they delivered.
+**Custom Web Apps**<br>
+When off-the-shelf tools don't fit, I build lightweight internal apps such as scorecards, intake forms, deal desk tools and portals for sales and customer teams. I turn loose requirements into working tools, then improve them based on how people use them.
+
+**Cloud and Infrastructure**<br>
+I deploy and host the code behind GTM systems on cloud platforms such as Render and Modal, including APIs, webhooks, scheduled jobs and AI agents. I manage environments, secrets and scaling, and set up monitoring and logging so I can spot failures early and keep every system running reliably in production.
+
+</details>
+
+<details>
+<summary><b>Revenue operations</b></summary>
+
+**CRM Architecture and Enrichment**<br>
+I design CRM structures that match how the business actually sells: pipelines, stage exit criteria, required fields and account hierarchies. I keep records complete and accurate through enrichment, deduplication and data hygiene rules, so every forecast and deal review starts from trusted data.
+
+**Forecasting, Capacity Modelling and Quota Management**<br>
+I set up forecast categories and stage definitions that give leadership a reliable weekly view of the number. I build capacity models from historical performance, rep ramp and headcount plans to test whether targets are realistic, then work with Finance to split agreed targets into ramp-adjusted quotas and track attainment in the CRM.
+
+**Dashboards and Reporting**<br>
+I build executive and team dashboards covering pipeline, forecast, coverage, conversion and rep performance. I also prepare the data and narrative for weekly, monthly and quarterly business reviews, so leadership sees what moved, why, and what to do next.
+
+**Team and Cross-Functional Leadership**<br>
+I work directly with Sales, Marketing, Customer Success, Finance and IT to decide what's worth building, set priorities and turn business needs into working systems. I lead training, adoption and change management so new processes and tools get used, and keep stakeholders aligned on the roadmap and results.
+
+</details>
+
+<details>
+<summary><b>Agentic AI systems</b></summary>
+
+I build AI agents and assistants that reps actually use, including account scoring, call prep and coaching from call recordings, deal research, and getting answers to GTM questions without filing a ticket. I judge when a prompt is enough and when something needs to be built properly, then put it inside the tools teams already work in.
+
+</details>
+
+<details>
+<summary><b>No-code automation</b></summary>
+
+I automate repetitive commercial processes with tools such as n8n, Make, Zapier, Clay and CRM workflows, from weekly data pulls to renewals, quotes and pipeline alerts. I start with quick wins, scale what works and make sure teams adopt it.
+
+</details>
+
+<img src="github-stats-tools.gif" width="100%" alt="$5M+ revenue influenced, 200+ systems built, 50,000+ records enriched, 5,000+ hours saved. Tools I use.">
+
+## Case studies
+
+<a href="https://github.com/Aishattu/Ads-lead-qualification-agent"><img src="cards/lead-qualification-agent.png" width="49%" alt="Lead Qualification Agent: Every ad lead tiered and scored in seconds, then routed to the right SDR."></a>
+<a href="https://github.com/Aishattu/End-to-end-Sales-Funnel"><img src="cards/end-to-end-sales-funnel.png" width="49%" alt="End-to-end Sales Funnel: Every lead scored, tiered and routed, with the best channel known."></a>
+<a href="https://github.com/Aishattu/Anaconda-Prospect-Research"><img src="cards/prospect-research-tool.png" width="49%" alt="Prospect Research Tool: One search, about 40 seconds, with a clear verdict and evidence."></a>
+<a href="https://github.com/Aishattu/HubSpot-Lead-Re-enrichment"><img src="cards/hubspot-lead-re-enrichment.png" width="49%" alt="HubSpot Lead Re-enrichment: Reps only get verified leads. No wasted first touch."></a>
+<a href="https://github.com/Aishattu/hubspot-partner-conflict-check"><img src="cards/partner-lead-conflict-check.png" width="49%" alt="Partner Lead Conflict Check: Every partner lead gets a clear owner on arrival. No double outreach."></a>
+<a href="https://github.com/Aishattu/news-signal-tracker"><img src="cards/news-signal-tracker.png" width="49%" alt="News Signal Tracker: AI adopters caught fast. SDRs get contacts ready, no research."></a>
+<a href="https://github.com/Aishattu/custom-apify-actors"><img src="cards/custom-apify-actors.png" width="49%" alt="Custom Apify Actors: New hiring signals every day, sent to Clay with no cleanup."></a>
+
+## How I work
+
+**Discover → Map → Build and Test → Launch and Improve**
+
+<details>
+<summary><b>1. Discover</b></summary>
+
+I start by understanding your revenue plan: what you're trying to achieve and where systems are needed to get there. I then sit with each team, including Sales, Marketing and Customer Success, to understand their bottlenecks, what takes up their time and how they want systems delivered. This keeps every team aligned and makes sure I build something people will actually want to use, based on their perspective rather than my assumptions.
+
+</details>
+
+<details>
+<summary><b>2. Map</b></summary>
+
+I map every process end to end, including the handoffs between teams, and decide where each step needs a human in the loop, an AI agent or a deterministic workflow. I plan which tools connect, how data flows between them and which system is the source of truth, define the logic, triggers and rules for each workflow, and agree on how success will be measured. Once everyone agrees on the processes, I document them as SOPs and save them somewhere every team can access and use going forward.
+
+</details>
+
+<details>
+<summary><b>3. Build and Test</b></summary>
+
+I build the workflows, integrations, agentic systems and CRM architecture, then test them against real scenarios and edge cases. Each piece is checked for accuracy and reliability before it reaches the team.
+
+</details>
+
+<details>
+<summary><b>4. Launch and Improve</b></summary>
+
+I launch the system with the team, gather feedback and improve it based on how people actually use it. Systems keep evolving with the business instead of being built once and left behind.
+
+</details>
