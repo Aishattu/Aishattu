@@ -6,16 +6,16 @@
 <summary><b>GTM engineering</b></summary>
 
 **Signal-Based Lead Generation**<br>
-I build signal-triggered outbound systems that act on buying intent such as hiring, funding, tech changes, product usage and engagement. Signals are captured, enriched and scored, then sent to reps with context and messaging, so they reach the right accounts at the right time.
+I build systems that capture buying and behaviour signals such as hiring, funding, tech changes, product usage and engagement. Signals are enriched and scored, then sent wherever they need to go, whether that is the CRM, a campaign, a sequence or the team that should act on them, so the right accounts get the right response at the right time.
 
 **Lead Qualification and Routing**<br>
-I design routing systems that get every inbound, product-qualified and outbound lead to the right owner quickly. I build scoring and qualification logic, territory and account ownership rules, and assignment based on rotation or capacity, so no lead sits unworked and the handoff from marketing to sales stays clean.
+I design systems that decide where every lead should go next, whether that is an owner, a campaign, a nurture or follow-up sequence, or another team. I build the scoring, qualification and assignment rules behind it, such as ownership, territory, rotation or capacity, so leads are acted on quickly and nothing falls through the gaps between teams.
 
 **API and Integrations**<br>
-I connect the GTM stack so data moves correctly between the CRM, the data warehouse, product databases and sales tools. I build and maintain integrations across platforms such as Salesforce, HubSpot, Clay and call recording tools, and monitor them so issues are caught before they reach reporting.
+I connect the GTM stack so data moves correctly between the CRM, the data warehouse, product databases and the tools each team uses. I build and maintain integrations across platforms such as Salesforce, HubSpot and Clay, as well as marketing, support and product tools, and monitor them so issues are caught before they affect the teams relying on that data.
 
 **Custom Web Apps**<br>
-When off-the-shelf tools don't fit, I build lightweight internal apps such as scorecards, intake forms, deal desk tools and portals for sales and customer teams. I turn loose requirements into working tools, then improve them based on how people use them.
+When off-the-shelf tools don't fit, I build lightweight internal apps such as scorecards, intake forms, deal desk tools and portals for any team that needs them. I turn loose requirements into working tools, then improve them based on how people use them.
 
 **Cloud and Infrastructure**<br>
 I deploy and host the code behind GTM systems on cloud platforms such as Render and Modal, including APIs, webhooks, scheduled jobs and AI agents. I manage environments, secrets and scaling, and set up monitoring and logging so I can spot failures early and keep every system running reliably in production.
@@ -26,30 +26,30 @@ I deploy and host the code behind GTM systems on cloud platforms such as Render 
 <summary><b>Revenue operations</b></summary>
 
 **CRM Architecture and Enrichment**<br>
-I design CRM structures that match how the business actually sells: pipelines, stage exit criteria, required fields and account hierarchies. I keep records complete and accurate through enrichment, deduplication and data hygiene rules, so every forecast and deal review starts from trusted data.
+I design CRM structures that match how the business actually works: pipelines, stage criteria, required fields and account hierarchies. I keep records complete and accurate through enrichment, deduplication and data hygiene rules, so every team, report and decision starts from trusted data.
 
 **Forecasting, Capacity Modelling and Quota Management**<br>
-I set up forecast categories and stage definitions that give leadership a reliable weekly view of the number. I build capacity models from historical performance, rep ramp and headcount plans to test whether targets are realistic, then work with Finance to split agreed targets into ramp-adjusted quotas and track attainment in the CRM.
+I set up forecast categories and stage definitions that give leadership a reliable view of the number. I build capacity models from historical performance, ramp and headcount plans to test whether targets are realistic, then work with Finance to split agreed targets into ramp-adjusted quotas and track attainment in the CRM.
 
 **Dashboards and Reporting**<br>
-I build executive and team dashboards covering pipeline, forecast, coverage, conversion and rep performance. I also prepare the data and narrative for weekly, monthly and quarterly business reviews, so leadership sees what moved, why, and what to do next.
+I build executive and team dashboards across sales, marketing, customer success, support and product, covering metrics such as pipeline, forecast, conversion, campaign performance and customer health. I also prepare the data and narrative for weekly, monthly and quarterly business reviews, so leadership sees what moved, why, and what to do next.
 
 **Team and Cross-Functional Leadership**<br>
-I work directly with Sales, Marketing, Customer Success, Finance and IT to decide what's worth building, set priorities and turn business needs into working systems. I lead training, adoption and change management so new processes and tools get used, and keep stakeholders aligned on the roadmap and results.
+I work directly with Sales, Marketing, Customer Success, Support, Product, Finance and IT to decide what's worth building, set priorities and turn business needs into working systems. I lead training, adoption and change management so new processes and tools get used, and keep stakeholders aligned on the roadmap and results.
 
 </details>
 
 <details>
 <summary><b>Agentic AI systems</b></summary>
 
-I build AI agents and assistants that reps actually use, including account scoring, call prep and coaching from call recordings, deal research, and getting answers to GTM questions without filing a ticket. I judge when a prompt is enough and when something needs to be built properly, then put it inside the tools teams already work in.
+I build AI agents and assistants that teams actually use across sales, marketing, support and product, for work such as research, scoring, call and meeting prep, coaching, and getting answers without filing a ticket. I judge when a prompt is enough and when something needs to be built properly, then put it inside the tools teams already work in.
 
 </details>
 
 <details>
 <summary><b>No-code automation</b></summary>
 
-I automate repetitive commercial processes with tools such as n8n, Make, Zapier, Clay and CRM workflows, from weekly data pulls to renewals, quotes and pipeline alerts. I start with quick wins, scale what works and make sure teams adopt it.
+I automate repetitive processes across GTM teams with tools such as n8n, Make, Zapier, Clay and CRM workflows, from data pulls and alerts to renewals, quotes, handoffs and reporting. I start with quick wins, scale what works and make sure teams adopt it.
 
 </details>
 
