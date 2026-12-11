@@ -1,4 +1,4 @@
-<img src="github-banner-dark-coral.gif" width="100%" alt="Building systems that power every step of your revenue plan.">
+<img src="github-banner-dark-coral.gif" width="100%" alt="Building systems that power every step of your revenue plan. $5M+ revenue influenced, 200+ systems built, 50,000+ records enriched, 300K+ data governed, 5,000+ hours saved.">
 
 ## Skills
 
@@ -61,7 +61,7 @@ I automate repetitive processes across GTM teams with tools such as n8n, Make, Z
 </tr>
 </table>
 
-<img src="github-stats-tools.gif" width="100%" alt="$5M+ revenue influenced, 200+ systems built, 50,000+ records enriched, 5,000+ hours saved. Tools I use.">
+<img src="github-tools.gif" width="100%" alt="Tools I use: Salesforce, HubSpot, Clay, Claude Code, n8n and more.">
 
 ## Case studies
 
