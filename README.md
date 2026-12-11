@@ -1,8 +1,8 @@
 <img src="github-banner-dark-coral.gif" width="100%" alt="Building systems that power every step of your revenue plan. $5M+ revenue influenced, 200+ systems built, 50,000+ records enriched, 300K+ data governed, 5,000+ hours saved.">
 
-## Skills
+<h2 align="center">Skills</h2>
 
-I work across different layers of revenue and GTM systems.
+<p align="center">I work across different layers of revenue and GTM systems.</p>
 
 <table>
 <tr>
@@ -63,7 +63,7 @@ I automate repetitive processes across GTM teams with tools such as n8n, Make, Z
 
 <img src="github-tools.gif" width="100%" alt="Tools I use: Salesforce, HubSpot, Clay, Claude Code, n8n and more.">
 
-## Case studies
+<h2 align="center">Case studies</h2>
 
 <a href="https://github.com/Aishattu/Ads-lead-qualification-agent"><img src="cards/lead-qualification-agent.png" width="49%" alt="Lead Qualification Agent: Every ad lead tiered and scored in seconds, then routed to the right SDR."></a>
 <a href="https://github.com/Aishattu/End-to-end-Sales-Funnel"><img src="cards/end-to-end-sales-funnel.png" width="49%" alt="End-to-end Sales Funnel: Every lead scored, tiered and routed, with the best channel known."></a>
@@ -73,9 +73,9 @@ I automate repetitive processes across GTM teams with tools such as n8n, Make, Z
 <a href="https://github.com/Aishattu/news-signal-tracker"><img src="cards/news-signal-tracker.png" width="49%" alt="News Signal Tracker: AI adopters caught fast. SDRs get contacts ready, no research."></a>
 <a href="https://github.com/Aishattu/custom-apify-actors"><img src="cards/custom-apify-actors.png" width="49%" alt="Custom Apify Actors: New hiring signals every day, sent to Clay with no cleanup."></a>
 
-## How I work
+<h2 align="center">How I work</h2>
 
-**Discover → Map → Build and Test → Launch and Improve**
+<p align="center"><b>Discover → Map → Build and Test → Launch and Improve</b></p>
 
 <table>
 <tr>
