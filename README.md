@@ -77,30 +77,45 @@ I automate repetitive processes across GTM teams with tools such as n8n, Make, Z
 
 **Discover → Map → Build and Test → Launch and Improve**
 
+<table>
+<tr>
+<td width="50%" valign="top">
 <details>
-<summary><b>1. Discover</b></summary>
+<summary><h3>1. Discover</h3></summary>
 
 I start by understanding your revenue plan: what you're trying to achieve and where systems are needed to get there. I then sit with each team, including Sales, Marketing and Customer Success, to understand their bottlenecks, what takes up their time and how they want systems delivered. This keeps every team aligned and makes sure I build something people will actually want to use, based on their perspective rather than my assumptions.
 
 </details>
-
+<img src="spacer.png" align="left" width="1000" height="1" alt="">
+</td>
+<td width="50%" valign="top">
 <details>
-<summary><b>2. Map</b></summary>
+<summary><h3>2. Map</h3></summary>
 
 I map every process end to end, including the handoffs between teams, and decide where each step needs a human in the loop, an AI agent or a deterministic workflow. I plan which tools connect, how data flows between them and which system is the source of truth, define the logic, triggers and rules for each workflow, and agree on how success will be measured. Once everyone agrees on the processes, I document them as SOPs and save them somewhere every team can access and use going forward.
 
 </details>
-
+<img src="spacer.png" align="left" width="1000" height="1" alt="">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <details>
-<summary><b>3. Build and Test</b></summary>
+<summary><h3>3. Build and Test</h3></summary>
 
 I build the workflows, integrations, agentic systems and CRM architecture, then test them against real scenarios and edge cases. Each piece is checked for accuracy and reliability before it reaches the team.
 
 </details>
-
+<img src="spacer.png" align="left" width="1000" height="1" alt="">
+</td>
+<td width="50%" valign="top">
 <details>
-<summary><b>4. Launch and Improve</b></summary>
+<summary><h3>4. Launch and Improve</h3></summary>
 
 I launch the system with the team, gather feedback and improve it based on how people actually use it. Systems keep evolving with the business instead of being built once and left behind.
 
 </details>
+<img src="spacer.png" align="left" width="1000" height="1" alt="">
+</td>
+</tr>
+</table>
